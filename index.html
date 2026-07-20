@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shivam Stationery Mart</title>
+    <!-- Tailwind CSS for styling -->
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 font-sans antialiased">
+
+    <!-- 📞 ROW 1: TOP CONTACT BAR -->
+    <div class="bg-[#111] text-white text-xs py-2 px-4 border-b border-gray-800">
+        <div class="max-w-7xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-2 text-center sm:text-left">
+            <div class="flex flex-wrap justify-center sm:justify-start items-center gap-4 font-bold">
+                <span class="text-yellow-400">📞 Phone: <span class="text-white font-medium">+91 7227956996 / +91 9737380792</span></span>
+                <span class="text-gray-600 hidden sm:inline">|</span>
+                <span class="text-yellow-400">✉️ Email: <span class="text-white font-medium">Shivamdjsound@gmail.com</span></span>
+            </div>
+            <div class="text-yellow-400 font-bold">🕒 Timing: <span class="text-white font-medium">Mon - Sun: 08:00 AM - 10:00 PM</span></div>
+        </div>
+    </div>
+
+    <!-- 🟦 ROW 2: RETAIL HEADER -->
+    <header class="bg-[#131921] text-white p-4 sticky top-0 z-50 shadow-md">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-4">
+            
+            <!-- Logo Box -->
+            <div class="flex items-center gap-3">
+                <span class="text-3xl">📚</span>
+                <div class="text-left">
+                    <h1 class="text-xl font-bold tracking-wider text-white">SHIVAM <span class="text-yellow-400">STATIONERY</span></h1>
+                    <span class="text-xs text-gray-400 block font-semibold tracking-widest -mt-1">MART</span>
+                </div>
+            </div>
+
+            <!-- Deliver To India -->
+            <div class="flex items-center gap-2 border border-gray-700 p-2 rounded bg-[#1f2631] min-w-[130px]">
+                <span class="text-xl text-yellow-400">📍</span>
+                <div class="text-left text-xs leading-tight">
+                    <span class="text-gray-400 block">Deliver to</span>
+                    <strong class="text-white">India</strong>
+                </div>
+            </div>
+
+            <!-- Search Bar -->
+            <div class="flex-grow max-w-2xl w-full flex items-center">
+                <input type="text" class="w-full p-2.5 rounded-l text-black focus:outline-none border-2 border-transparent focus:border-yellow-500 text-sm" placeholder="Search Registers, Safety Materials, Pens...">
+                <button class="bg-[#febd69] text-gray-900 px-6 py-2.5 rounded-r font-bold hover:bg-[#f3a847] transition text-sm">
+                    🔍 Search
+                </button>
+            </div>
+
+            <!-- Cart Basket -->
+            <div class="relative flex items-center gap-2 p-2 rounded hover:bg-gray-800 cursor-pointer transition">
+                <span class="text-3xl">🛒</span>
+                <span class="absolute -top-1 -right-1 bg-yellow-500 text-gray-900 text-xs font-bold rounded-full h-5 w-5 flex items-center justify-center">0</span>
+                <span class="font-semibold text-sm hidden sm:inline">Basket</span>
+            </div>
+
+        </div>
+    </header>
+
+    <!-- 🟩 ROW 3: CATEGORIES BAR -->
+    <nav class="bg-[#232f3e] text-white py-2.5 px-4 shadow-inner overflow-x-auto">
+        <div class="max-w-7xl mx-auto flex items-center gap-6 text-xs font-bold tracking-wider uppercase whitespace-nowrap">
+            <div class="flex items-center gap-1 cursor-pointer text-yellow-400">☰ ALL</div>
+            <a href="#" class="hover:text-yellow-400 transition">SAFETY MATERIALS</a>
+            <a href="#" class="hover:text-yellow-400 transition">LONGBOOKS</a>
+            <a href="#" class="hover:text-yellow-400 transition">CLEANING MATERIALS</a>
+            <a href="#" class="hover:text-yellow-400 transition">PENS, MARKERS</a>
+            <a href="#" class="hover:text-yellow-400 transition">REGISTER</a>
+        </div>
+    </nav>
+
+    <!-- MAIN CONTENT -->
+    <main class="max-w-7xl mx-auto px-4 py-6">
+        
+        <!-- 🟧 ROW 4: HERO BANNER -->
+        <div class="w-full h-44 bg-gradient-to-r from-blue-200 to-indigo-200 rounded-lg shadow-sm border border-gray-300 flex items-center justify-between px-6 mb-8">
+            <button class="text-3xl text-gray-500 font-bold">‹</button>
+            <div class="text-center">
+                <h2 class="text-2xl sm:text-3xl font-black text-gray-700 tracking-tight">&lt; IMAGES / ADD SECTIONS SLIDER &gt;</h2>
+                <p class="text-xs uppercase tracking-widest text-gray-600 mt-1 font-semibold">Bulk Stationery & Safety Equipment Wholesale Portal</p>
+            </div>
+            <button class="text-3xl text-gray-500 font-bold">›</button>
+        </div>
+
+        <!-- 🟨 ROW 5: 4-COLUMN PRODUCT GRID -->
+        <div class="text-left">
+            <h3 class="text-lg font-bold text-gray-800 uppercase tracking-wide border-b border-gray-300 pb-2 mb-6">
+                ⚡ Top Selling Stationery & Gear
+            </h3>
+            
+            <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
+                <!-- Card 1 -->
+                <div class="bg-white border border-gray-200 rounded p-4 shadow-sm flex flex-col justify-between">
+                    <div>
+                        <div class="w-full h-40 bg-gray-100 rounded mb-3 flex items-center justify-center text-gray-400 text-xs font-mono border border-dashed border-gray-300">[ Classmate Notebook Image ]</div>
+                        <h4 class="font-semibold text-gray-800 text-sm line-clamp-2">Classmate Premium A4 Longbook (200 Pages, Soft Cover)</h4>
+                        <p class="text-xs text-green-600 font-medium mt-1">In Stock</p>
+                    </div>
+                    <div class="mt-4">
+                        <div class="flex items-baseline gap-2">
+                            <span class="text-xl font-bold text-gray-900">₹65</span>
+                            <span class="text-xs text-gray-400 line-through">M.R.P: ₹80</span>
+                        </div>
+                        <button class="w-full bg-[#ffd814] hover:bg-[#f7ca00] text-gray-950 font-semibold py-2 rounded-full mt-3 text-xs shadow-sm transition">Add to Cart</button>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="bg-white border border-gray-200 rounded p-4 shadow-sm flex flex-col justify-between">
+                    <div>
+                        <div class="w-full h-40 bg-gray-100 rounded mb-3 flex items-center justify-center text-gray-400 text-xs font-mono border border-dashed border-gray-300">[ Doms Pencil Pack Image ]</div>
+                        <h4 class="font-semibold text-gray-800 text-sm line-clamp-2">Doms Groove Graphite Pencils (Pack of 10 with Eraser)</h4>
+                        <p class="text-xs text-green-600 font-medium mt-1">In Stock</p>
+                    </div>
+                    <div class="mt-4">
+                        <div class="flex items-baseline gap-2">
+                            <span class="text-xl font-bold text-gray-900">₹45</span>
+                            <span class="text-xs text-gray-400 line-through">M.R.P: ₹60</span>
+                        </div>
+                        <button class="w-full bg-[#ffd814] hover:bg-[#f7ca00] text-gray-950 font-semibold py-2 rounded-full mt-3 text-xs shadow-sm transition">Add to Cart</button>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="bg-white border border-gray-200 rounded p-4 shadow-sm flex flex-col justify-between">
+                    <div>
+                        <div class="w-full h-40 bg-gray-100 rounded mb-3 flex items-center justify-center text-gray-400 text-xs font-mono border border-dashed border-gray-300">[ Safety Gloves Image ]</div>
+                        <h4 class="font-semibold text-gray-800 text-sm line-clamp-2">Heavy Duty Industrial Rubber Safety Gloves (Yellow, Large)</h4>
+                        <p class="text-xs text-red-600 font-medium mt-1">Only 5 left</p>
+                    </div>
+                    <div class="mt-4">
+                        <div class="flex items-baseline gap-2">
+                            <span class="text-xl font-bold text-gray-900">₹149</span>
+                            <span class="text-xs text-gray-400 line-through">M.R.P: ₹249</span>
+                        </div>
+                        <button class="w-full bg-[#ffd814] hover:bg-[#f7ca00] text-gray-950 font-semibold py-2 rounded-full mt-3 text-xs shadow-sm transition">Add to Cart</button>
+                    </div>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="bg-white border border-gray-200 rounded p-4 shadow-sm flex flex-col justify-between">
+                    <div>
+                        <div class="w-full h-40 bg-gray-100 rounded mb-3 flex items-center justify-center text-gray-400 text-xs font-mono border border-dashed border-gray-300">[ Office Register Image ]</div>
+                        <h4 class="font-semibold text-gray-800 text-sm line-clamp-2">Hardbound Account Register No. 4 (Ruled, 300 Pages)</h4>
+                        <p class="text-xs text-green-600 font-medium mt-1">In Stock</p>
+                    </div>
+                    <div class="mt-4">
+                        <div class="flex items-baseline gap-2">
+                            <span class="text-xl font-bold text-gray-900">₹190</span>
+                            <span class="text-xs text-gray-400 line-through">M.R.P: ₹250</span>
+                        </div>
+                        <button class="w-full bg-[#ffd814] hover:bg-[#f7ca00] text-gray-950 font-semibold py-2 rounded-full mt-3 text-xs shadow-sm transition">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- 🟦 ROW 6: FOOTER -->
+    <footer class="bg-[#1f2631] text-white text-xs py-10 mt-16 border-t border-gray-700">
+        <div class="max-w-7xl mx-auto px-4 grid grid-cols-1 md:grid-cols-3 gap-8 text-left">
+            <div>
+                <h5 class="font-bold text-yellow-400 mb-3 text-sm uppercase">Shivam Stationery Mart</h5>
+                <p class="text-gray-300 leading-relaxed">Your wholesale partner for registers, notebooks, safety materials and store cleanings.</p>
+            </div>
+            <div>
+                <h5 class="font-bold text-yellow-400 mb-3 text-sm uppercase">📍 Store Location</h5>
+                <p class="text-white leading-relaxed font-medium bg-[#131921] p-3 rounded border border-gray-700">Shop No. 14, Near Masat Panchayat, Khanvel Road, Silvassa Dadra & Nagar Haveli - 396230</p>
+            </div>
+            <div>
+                <h5 class="font-bold text-yellow-400 mb-3 text-sm uppercase">📞 Contact Info</h5>
+                <p class="mb-2 text-yellow-400 font-bold">Phone: <span class="text-white font-normal block mt-0.5">+91 7227956996 / +91 9737380792</span></p>
+                <p class="text-yellow-400 font-bold">Email: <span class="text-white font-normal block mt-0.5">Shivamdjsound@gmail.com</span></p>
+            </div>
+        </div>
+        <p class="text-center text-gray-500 mt-10 pt-4 border-t border-gray-800">© 2026 Shivam Stationery Mart. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
